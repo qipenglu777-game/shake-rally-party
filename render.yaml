@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: shake-rally-party
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /healthz
+    envVars:
+      - key: RALLY_ACCESS_CONFIG
+        sync: false
